@@ -50,6 +50,39 @@ Tela em que o usuário escolhe as verduras que completarão a composição da ce
 
 <img width="253" height="461" alt="TELA 6 - VERDURAS" src="https://github.com/user-attachments/assets/3cc05954-190d-469e-ae37-726df4ae0330" />
 
+---
+
+## Tela 7 – Revisão da Cesta e Endereço
+
+Tela em que o usuário revisa os itens selecionados e informa o endereço de entrega.
+
+<img width="247" height="458" alt="TELA 7 - CESTA + ENDEREÇO" src="https://github.com/user-attachments/assets/7e12936a-6603-43c4-b035-8a77ce8512df" />
+
+---
+
+## Tela 8 – Pagamento
+
+Tela em que o usuário informa os dados necessários para realizar o pagamento da assinatura.
+
+
+<img width="246" height="462" alt="TELA 8 - PAGAMENTO" src="https://github.com/user-attachments/assets/4657944d-4ceb-478f-8896-c2fdcbdf3870" />
+
+---
+
+## Tela 9 – Confirmação da Assinatura
+
+Tela final que confirma a realização da assinatura e apresenta os detalhes do pedido.
+
+<img width="250" height="533" alt="TELA 9 - CONFIRMAÇÃO" src="https://github.com/user-attachments/assets/a41328e0-4ebd-4d0e-a026-1574cb0da42e" />
+
+
+## Conclusão
+
+O protótipo de telas apresentado demonstra o fluxo completo de navegação do sistema, desde a identificação do usuário até a confirmação da assinatura.
+
+A partir dessas telas, é possível visualizar como o usuário interage com o sistema e compreender a organização das funcionalidades propostas.
+
+Este protótipo serve como base para as próximas etapas do projeto, onde será realizada a implementação do sistema.
 
 
 

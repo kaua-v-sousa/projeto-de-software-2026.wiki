@@ -11,6 +11,12 @@ Este projeto apresenta a proposta inicial do sistema FeiraNaBox, desenvolvido pa
 Nesta primeira entrega foram elaborados o protótipo das telas do sistema e a lista de classes relacionadas ao funcionamento da aplicação.
 
 
+##🎥 Vídeo explicativo da entrega( Protótipo + Lista de Classes)
+
+ Link do Vídeo: https://youtu.be/QTGEn_Xtqo4
+
+---
+
 ## Entregas desta etapa
  - Protótipo de Telas
  - Lista de Classes

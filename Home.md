@@ -15,6 +15,13 @@ Nesta primeira entrega foram elaborados o protótipo das telas do sistema e a li
 
  Link do Vídeo: https://youtu.be/QTGEn_Xtqo4
 
+
+O projeto foi desenvolvido individualmente, sendo todas as etapas realizadas por mim.
+
+As atividades foram organizadas em etapas, incluindo a elaboração do protótipo de telas, identificação das classes candidatas e estruturação da documentação na Wiki.
+
+Cada parte foi construída de forma sequencial, garantindo a coerência entre o fluxo do sistema e os elementos do modelo proposto.
+
 ---
 
 ## Entregas desta etapa

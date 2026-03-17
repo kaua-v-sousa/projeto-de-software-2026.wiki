@@ -12,9 +12,9 @@ Nesta primeira entrega foram elaborados o protótipo das telas do sistema e a li
 
 
 ## Entregas desta etapa
- - [Prototipo-de-Telas](./Prototipo-de-Telas)
- - [Lista de Classes](./Lista-de-Classes)
+ - Protótipo de Telas
+ - Lista de Classes
 
 ## Páginas da documentação
- - [Protótipo de Telas](Prototipo-de-Telas)
- - [Lista de Classes](Lista-de-Classes)
+ - Protótipo de Telas
+ - Lista de Classes

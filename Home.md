@@ -13,7 +13,7 @@ Nesta primeira entrega foram elaborados o protótipo das telas do sistema e a li
 
 ##🎥 Vídeos explicativo da entrega
 
- Link do Vídeo( Protótipo + Lista de Classes): https://youtu.be/QTGEn_Xtqo4
+ Link do Vídeo( Protótipo + Lista de Classes): https://youtu.be/QTGEn_Xtqo4 
  Link do Vídeo( Diagrama de Classes): 
 
 

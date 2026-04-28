@@ -38,7 +38,9 @@ Classes geradas a partir do diagrama de sequência do UC3: viewPagamento, ctlPag
 
 Hierarquia de generalização/especialização da superclasse Produto (Fruta, Legume, Verdura) e classes de suporte: PlanoAssinatura, EnderecoEntrega e PreferenciaEntrega.
 
-![Classes de Projeto – Hierarquia Produto e Classes de Suporte](COLE_AQUI_O_LINK_DA_IMAGEM_PARTE4)
+![Classes de Projeto – Hierarquia Produto e Classes de Suporte]
+<img width="1434" height="807" alt="Captura de Tela 2026-04-28 às 16 14 36" src="https://github.com/user-attachments/assets/647bedfa-5531-4a3a-9806-4a2a1ad32986" />
+
 
 ---
 

@@ -80,3 +80,17 @@ O código está organizado na pasta
 ---
 
 ## Como executar
+
+
+
+Fluxo recomendado: UC1 → UC2 → UC3
+
+---
+
+## Vídeo de demonstração
+
+[link do vídeo aqui]
+
+---
+
+*FeiraNaBox · Projeto de Software · Mackenzie 2026 · Kauã Sousa – RA: 10444362*
